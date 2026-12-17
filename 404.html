@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Hotels &amp; Multifamily</title>
+<script>
+(function () {
+  var B = "/hm-preview";
+  var p = location.pathname;
+  if (p.indexOf(B) !== 0) { location.replace(B + "/not-found/"); return; }
+  var rest = p.slice(B.length).replace(/\/index\.html$/, "/");
+  var lower = rest.toLowerCase();
+  // A known page typed with capitals or a stray file name: open the real page.
+  var known = ["/boston", "/los-angeles", "/south-florida", "/developers", "/deal-analyst", "/investors",
+    "/property/medford-linden", "/property/east-boston-condor", "/property/everett-chelsea", "/property/cambridge-harvard", "/property/braintree-wood"];
+  var k = lower.replace(/\/+$/, "");
+  if (k === "") { location.replace(B + "/" + location.search + location.hash); return; }
+  if (known.indexOf(k) >= 0 && k !== rest) { location.replace(B + k + "/" + location.search + location.hash); return; }
+  location.replace(B + "/not-found/");
+})();
+</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#ECE3D4;color:#12161F;font:16px/1.5 system-ui,sans-serif}a{color:#2443C4}</style>
+</head><body><p>This page is not on the desk. <a href="/hm-preview/">Back to the front page</a></p></body></html>
