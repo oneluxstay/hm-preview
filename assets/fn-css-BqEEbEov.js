@@ -1,0 +1,1 @@
+import{j as t}from"./index-BhGKCYSU.js";const e="/hm-preview/assets/fn-BQzZgICk.css";function i(){return t.jsx("link",{rel:"stylesheet",href:(s=>typeof s=="string"&&s.startsWith("/")&&!s.startsWith("//")&&!s.startsWith("/hm-preview/")?"/hm-preview"+s:s)(e),precedence:"default"})}export{i as F};
