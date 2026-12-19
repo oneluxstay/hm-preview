@@ -1,27 +1,30 @@
 {
   "name": "Hotels & Multifamily",
-  "short_name": "H & M Desk",
+  "short_name": "Hotels & MF",
+  "description": "Hotels and multifamily, priced on their income.",
   "start_url": "/hm-preview/",
+  "scope": "/hm-preview/",
   "display": "standalone",
-  "background_color": "#ECE3D4",
+  "background_color": "#0C0F17",
   "theme_color": "#0C0F17",
   "icons": [
     {
-      "src": "/hm-preview/icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "/hm-preview/icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "/hm-preview/icon-maskable-512.png",
+      "src": "icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     }
-  ],
-  "scope": "/hm-preview/"
+  ]
 }
